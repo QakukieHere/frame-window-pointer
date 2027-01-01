@@ -1,7 +1,7 @@
 {
-  "geode": "4.0.0",
+  "geode": "v6.2.0",
   "gd": {
-    "win": "2.2074"
+    "win": "2.2091"
   },
   "id": "frame-window-pointer",
   "name": "Frame Window Pointer",
@@ -45,7 +45,7 @@
     "display-mode": {
       "type": "string",
       "default": "compact",
-      "oneOf": [
+      "one-of": [
         "compact",
         "detailed"
       ],
