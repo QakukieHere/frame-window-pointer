@@ -11,6 +11,14 @@ add_library(${PROJECT_NAME} SHARED
     src/ui/FrameOverlay.cpp
 )
 
+if (NOT DEFINED ENV{GEODE_SDK})
+    message(FATAL_ERROR "Unable to find Geode SDK! Environment variable GEODE_SDK is not set.")
+else()
+    message(STATUS "Found Geode: $ENV{GEODE_SDK}")
+endif()
+
+add_subdirectory($ENV{GEODE_SDK} ${CMAKE_CURRENT_BINARY_DIR}/geode)
+
 target_include_directories(${PROJECT_NAME} PRIVATE src)
 
 setup_geode_mod(${PROJECT_NAME})
