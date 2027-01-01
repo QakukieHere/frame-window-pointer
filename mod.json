@@ -1,12 +1,12 @@
 {
-  "geode": "6.2.0",
+  "geode": "6.2.1",
   "gd": {
     "win": "2.2091"
   },
   "id": "frame-window-pointer",
   "name": "Frame Window Pointer",
   "version": "1.0.0",
-  "developer": "Frame Window Pointer",
+  "developer": "Qakukie",
   "description": "Analyze saved Geometry Dash attempts by replaying click inputs at shifted frame timings and display the successful timing windows.",
   "settings": {
     "enabled": {
